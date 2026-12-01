@@ -1,0 +1,37 @@
+/* User-supplied dot art; original background lines and crosses are unchanged. */
+.pixel-ornaments { position:fixed; inset:0; pointer-events:none; z-index:-1; overflow:hidden; }
+.ornament { position:absolute; display:block; filter:url(#pixel-ink); user-select:none; pointer-events:none; }
+.ornament-stars { width:440px; left:50%; top:50%; transform:translate(-50%,-50%) rotate(-8deg); opacity:.48; }
+.ornament-botanical { width:300px; left:-45px; top:-25px; opacity:.44; }
+.ornament-flourish { width:370px; right:-50px; bottom:-45px; opacity:.44; transform:rotate(-7deg); }
+@media(min-width:1700px) {
+ .ornament-stars { width:520px; }
+ .ornament-botanical { width:350px; left:-30px; }
+ .ornament-flourish { width:430px; right:-30px; }
+}
+@media(max-width:1100px) {
+ .ornament-stars { width:370px; opacity:.38; }
+ .ornament-botanical { width:250px; left:-75px; opacity:.38; }
+ .ornament-flourish { width:300px; right:-85px; opacity:.38; }
+}
+@media(max-width:600px) {
+ .ornament-stars { width:280px; opacity:.28; }
+ .ornament-botanical { width:180px; left:-60px; top:-15px; opacity:.34; }
+ .ornament-flourish { width:230px; right:-75px; bottom:-20px; opacity:.34; }
+}
+
+/* Halfway between the original edge positions and the previous inset. */
+.ornament-botanical { left:-8.5px; top:-.5px; }
+.ornament-flourish { right:-11px; bottom:-10.5px; }
+@media(min-width:1700px) {
+ .ornament-botanical { left:6px; top:3.5px; }
+ .ornament-flourish { right:6px; bottom:-6.5px; }
+}
+@media(max-width:1100px) {
+ .ornament-botanical { left:-28.5px; top:-2.5px; }
+ .ornament-flourish { right:-33.5px; bottom:-12.5px; }
+}
+@media(max-width:600px) {
+ .ornament-botanical { left:-24px; top:.5px; }
+ .ornament-flourish { right:-31.5px; bottom:-2px; }
+}
