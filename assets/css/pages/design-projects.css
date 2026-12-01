@@ -1,0 +1,12 @@
+:is(.design-project-dialog, .screenshot-project-dialog) { width:min(1050px,calc(100vw - 40px)); }
+:is(.design-project-dialog, .screenshot-project-dialog) .project-gallery { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px 22px; margin-top:32px; align-items:start; }
+:is(.design-project-dialog, .screenshot-project-dialog) .project-gallery figure:only-child { grid-column:1/-1; width:min(100%,720px); justify-self:center; }
+:is(.design-project-dialog, .screenshot-project-dialog) .project-gallery figure { margin:0; min-width:0; }
+:is(.design-project-dialog, .screenshot-project-dialog) .project-gallery img { width:100%; height:auto; background:#fff; }
+:is(.design-project-dialog, .screenshot-project-dialog) .project-gallery figcaption { margin-top:10px; font-size:13px; color:var(--muted); line-height:1.6; }
+:is(.design-project-dialog, .screenshot-project-dialog) #project-dialog-body > p, :is(.design-project-dialog, .screenshot-project-dialog) .project-highlights { max-width:78ch; }
+:is(.design-project-dialog, .screenshot-project-dialog) h3 { margin-top:27px; }
+@media(max-width:650px) { :is(.design-project-dialog, .screenshot-project-dialog) { width:calc(100vw - 24px); } :is(.design-project-dialog, .screenshot-project-dialog) .project-gallery { grid-template-columns:1fr; gap:24px; } }
+
+.screenshot-project-dialog:not(.design-project-dialog) .project-gallery { grid-template-columns:1fr; }
+.screenshot-project-dialog:not(.design-project-dialog) .project-gallery figure { width:100%; max-width:900px; justify-self:center; }

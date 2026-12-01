@@ -34,9 +34,101 @@ window.PORTFOLIO = {
       "title": "Diploma in Information Technology",
       "subtitle": "Republic Polytechnic",
       "description": "Major in Full Stack Development."
+    },
+    {
+      "date": "2022 — 2024",
+      "title": "Manjusri Secondary School",
+      "subtitle": "Singapore",
+      "description": "Sat the O and N Level examinations."
+    },
+    {
+      "date": "2019 — 2022",
+      "title": "No. 1 Middle School of Heze",
+      "subtitle": "Shandong, China",
+      "description": "Sat the National College Entrance Examination (Gaokao)."
     }
   ],
   "projects": [
+    {
+      "id": "green-plan-website-design",
+      "category": "design",
+      "categoryLabel": "Visual / web design",
+      "title": "City in Nature — Website Design",
+      "summary": "A four-page visual design exploring Singapore’s green spaces, community events and sustainability.",
+      "coverText": "City in Nature",
+      "coverColor": "#dce6d4",
+      "image": "assets/images/projects/design/website-home.png",
+      "imageAlt": "Home page artboard from the SG Green Plan Photoshop design.",
+      "details": "A C257 design coursework project created in Adobe Photoshop. The work includes Home, Events, About and Contact page designs for an SG Green Plan 2030 concept website. These are visual page designs, rather than a coded website.",
+      "designApproach": "The four pages share a consistent navigation and visual identity. Each page gives a different task a clear place: discovering the theme, browsing events, learning about the initiative or getting involved.",
+      "visualStyle": "Cream backgrounds and dark green typography support the nature theme. Landscape photography, botanical details and soft green panels connect the page layouts, while yellow accents draw attention to calls to action.",
+      "highlights": [
+        "Designed four related page layouts with consistent navigation and footer styling.",
+        "Used visual hierarchy to organise event cards, information sections and a contact-form concept."
+      ],
+      "stack": "Adobe Photoshop · Page layout · Typography · Visual hierarchy",
+      "github": "",
+      "live": "",
+      "role": "Designer",
+      "year": "",
+      "gallery": [
+        {
+          "image": "assets/images/projects/design/website-home.png",
+          "alt": "SG Green Plan Home page design",
+          "caption": "Home / introducing the city-in-nature theme"
+        },
+        {
+          "image": "assets/images/projects/design/website-events.png",
+          "alt": "SG Green Plan Events page design",
+          "caption": "Events / browsing activities"
+        },
+        {
+          "image": "assets/images/projects/design/website-about.png",
+          "alt": "SG Green Plan About page design",
+          "caption": "About / the story and milestones"
+        },
+        {
+          "image": "assets/images/projects/design/website-contact.png",
+          "alt": "SG Green Plan Contact page design",
+          "caption": "Contact / getting involved"
+        }
+      ]
+    },
+    {
+      "id": "city-in-nature-campaign",
+      "category": "design",
+      "categoryLabel": "Graphic / campaign design",
+      "title": "City in Nature — Digital Campaign",
+      "summary": "A coordinated promotional banner and nine-tile Instagram grid for an SG Green Plan 2030 concept campaign.",
+      "coverText": "City in Nature",
+      "coverColor": "#f2ecd8",
+      "image": "assets/images/projects/design/city-in-nature-banner.png",
+      "imageAlt": "City in Nature campaign banner with a cream and green palette.",
+      "details": "A C257 design coursework project using Adobe Photoshop and Adobe Illustrator. The deliverables pair a landscape promotional banner with a coordinated Instagram grid around the City in Nature theme.",
+      "designApproach": "The banner presents one prominent message and a clear call to action. The Instagram grid alternates photography and graphic tiles so the same campaign theme works across a sequence of square posts.",
+      "visualStyle": "Dark green headlines, cream backgrounds and pale green organic shapes form the shared palette. Yellow accents, leaf illustrations and Singapore nature photography connect both formats.",
+      "highlights": [
+        "Created a landscape banner combining bold typography, a photographic cut-out and illustrated greenery.",
+        "Designed a nine-tile Instagram grid balancing campaign messages with nature and community photography."
+      ],
+      "stack": "Adobe Photoshop · Adobe Illustrator · Image compositing · Social media layout",
+      "github": "",
+      "live": "",
+      "role": "Designer",
+      "year": "",
+      "gallery": [
+        {
+          "image": "assets/images/projects/design/city-in-nature-banner.png",
+          "alt": "Complete City in Nature banner",
+          "caption": "Promotional banner"
+        },
+        {
+          "image": "assets/images/projects/design/city-in-nature-instagram.png",
+          "alt": "Complete nine-tile City in Nature Instagram layout",
+          "caption": "Instagram / nine-tile campaign grid"
+        }
+      ]
+    },
     {
       "id": "telcoassist-ai",
       "category": "automation",
@@ -57,7 +149,19 @@ window.PORTFOLIO = {
       "github": "",
       "live": "https://telco-flow-ai.base44.app",
       "role": "Hackathon Team Member",
-      "year": ""
+      "year": "",
+      "gallery": [
+        {
+          "image": "assets/images/projects/live/telcoassist-ai-home.png",
+          "alt": "TelcoAssist AI live overview screen",
+          "caption": "Live website / support overview"
+        },
+        {
+          "image": "assets/images/projects/live/telcoassist-ai-assistant.png",
+          "alt": "TelcoAssist AI guided support assistant asking the user to select a telco",
+          "caption": "Live website / guided AI assistant"
+        }
+      ]
     },
     {
       "id": "gamenight",
@@ -67,8 +171,8 @@ window.PORTFOLIO = {
       "summary": "A community board game library with live availability, borrowing records and member reviews.",
       "coverText": "GameNight",
       "coverColor": "#eee4d6",
-      "image": "assets/images/projects/gamenight.jpeg",
-      "imageAlt": "GameNight game details screen showing Catan, availability and borrowing actions, from the project presentation.",
+      "image": "assets/images/projects/live/gamenight-home.png",
+      "imageAlt": "GameNight live community board game library homepage.",
       "details": "As a team member, I built the game catalogue and detail pages for a community board game borrowing platform.",
       "highlights": [
         "Built a catalogue for users to browse board games and check their availability.",
@@ -79,7 +183,24 @@ window.PORTFOLIO = {
       "github": "",
       "live": "https://c237-team1.onrender.com/",
       "role": "Team Member",
-      "year": ""
+      "year": "",
+      "gallery": [
+        {
+          "image": "assets/images/projects/live/gamenight-home.png",
+          "alt": "GameNight live community board game library homepage",
+          "caption": "Live website / library homepage"
+        },
+        {
+          "image": "assets/images/projects/live/gamenight-catalogue.png",
+          "alt": "GameNight live catalogue with game availability and ratings",
+          "caption": "Live website / game catalogue"
+        },
+        {
+          "image": "assets/images/projects/live/gamenight-details.png",
+          "alt": "GameNight live Catan details with availability and expected return date",
+          "caption": "Live website / individual game details"
+        }
+      ]
     },
     {
       "id": "module-go",
@@ -123,7 +244,19 @@ window.PORTFOLIO = {
       "github": "",
       "live": "https://1fannn.github.io/SideHustle-Launchpad/",
       "role": "Team Captain",
-      "year": "2026"
+      "year": "2026",
+      "gallery": [
+        {
+          "image": "assets/images/projects/live/sidehustle-launchpad-home.png",
+          "alt": "SideHustle Launchpad live website introducing the student business mentor",
+          "caption": "Live website / landing page"
+        },
+        {
+          "image": "assets/images/projects/live/sidehustle-launchpad-features.png",
+          "alt": "SideHustle Launchpad live features and workflow section",
+          "caption": "Live website / features and workflow"
+        }
+      ]
     },
     {
       "id": "meal-manager",
@@ -145,7 +278,14 @@ window.PORTFOLIO = {
       "github": "",
       "live": "https://meal-manager-k8a2.onrender.com/",
       "role": "Developer",
-      "year": "2026"
+      "year": "2026",
+      "gallery": [
+        {
+          "image": "assets/images/projects/live/meal-manager-home.png",
+          "alt": "Meal Manager live homepage with food illustrations",
+          "caption": "Live website / homepage"
+        }
+      ]
     }
   ],
   "skills": [

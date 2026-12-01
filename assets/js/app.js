@@ -75,6 +75,8 @@
   if (dialog) {
     document.querySelectorAll('[data-project]').forEach(button => button.addEventListener('click', () => {
       const item = data.projects.find(p => p.id === button.dataset.project);
+      dialog.classList.toggle("design-project-dialog", item.category === "design");
+      dialog.classList.toggle("screenshot-project-dialog", Boolean(item.gallery?.length));
       if (!item) return;
       const links = [
         ['github', 'GitHub'],
@@ -83,7 +85,25 @@
         const url = safeLink(item[key]);
         return url ? '<a href="' + escape(url) + '" target="_blank" rel="noopener noreferrer">' + label + '</a>' : '';
       }).join('');
-      document.querySelector('#project-dialog-body').innerHTML = '<p class="dialog-category">' + escape(item.categoryLabel || item.category).replace(" / ", ' <strong class="text-slash">/</strong> ') + '</p><h2 id="project-dialog-title">' + escape(item.title) + '</h2><p>' + escape(item.details) + '</p>' + (item.highlights?.length ? '<ul class="project-highlights">' + item.highlights.map(point => '<li>' + escape(point) + '</li>').join('') + '</ul>' : '') + (item.gallery?.length ? '<div class="project-gallery">' + item.gallery.map(picture => '<img src="' + escape(imagePath(picture.image)) + '" alt="' + escape(picture.alt) + '" loading="lazy">').join('') + '</div>' : '') + '<h3>Tools <strong class="text-slash">/</strong> methods</h3><p>' + escape(item.stack) + '</p>' + (links ? '<div class="dialog-links">' + links + '</div>' : '<p class="dialog-note">Project links will appear here when added.</p>');
+      const gallery = item.gallery?.length
+        ? (item.category === 'design' ? '' : '<h3>Website screenshots</h3>')
+          + '<div class="project-gallery">'
+          + item.gallery.map(picture => '<figure><a href="' + escape(imagePath(picture.image))
+            + '" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: ' + escape(picture.alt)
+            + '"><img src="' + escape(imagePath(picture.image)) + '" alt="' + escape(picture.alt)
+            + '" loading="lazy"></a>'
+            + (picture.caption ? '<figcaption>' + escape(picture.caption) + '</figcaption>' : '') + '</figure>').join('')
+          + '</div>'
+        : '';
+      document.querySelector('#project-dialog-body').innerHTML =
+        '<p class="dialog-category">' + escape(item.categoryLabel || item.category).replace(" / ", ' <strong class="text-slash">/</strong> ')
+        + '</p><h2 id="project-dialog-title">' + escape(item.title) + '</h2><p>' + escape(item.details) + '</p>'
+        + (item.highlights?.length ? '<ul class="project-highlights">' + item.highlights.map(point => '<li>' + escape(point) + '</li>').join('') + '</ul>' : '')
+        + (item.designApproach ? '<h3>Design approach</h3><p>' + escape(item.designApproach) + '</p>' : '')
+        + (item.visualStyle ? '<h3>Visual style</h3><p>' + escape(item.visualStyle) + '</p>' : '')
+        + (links ? '<div class="dialog-links">' + links + '</div>' : '')
+        + '<h3>Tools <strong class="text-slash">/</strong> methods</h3><p>' + escape(item.stack) + '</p>'
+        + gallery;
       projectOpener = button;
       dialog.showModal();
       document.body.classList.add('modal-open');
