@@ -92,6 +92,20 @@ window.PORTFOLIO = {
           "alt": "SG Green Plan Contact page design",
           "caption": "Contact / getting involved"
         }
+      ],
+      "caseStudy": [
+        {
+          "heading": "The communication goal",
+          "body": "The four-page visual concept presents SG Green Plan 2030 through an approachable City in Nature theme. The layout connects awareness of the initiative with events and a way to get in touch, instead of placing all the information on a single page."
+        },
+        {
+          "heading": "Page structure",
+          "body": "Home establishes the theme; Events makes activities easier to browse; About explains the initiative; Contact provides a form concept. Repeating navigation, footer elements and a shared visual language helps these separate pages feel like one website."
+        },
+        {
+          "heading": "Layout decisions",
+          "body": "Landscape photography introduces the subject immediately, while green panels organise supporting information. Headings establish a reading order, and yellow calls to action stand out against the quieter cream and green palette."
+        }
       ]
     },
     {
@@ -127,6 +141,24 @@ window.PORTFOLIO = {
           "alt": "Complete nine-tile City in Nature Instagram layout",
           "caption": "Instagram / nine-tile campaign grid"
         }
+      ],
+      "caseStudy": [
+        {
+          "heading": "Adapting one idea to two formats",
+          "body": "The campaign carries the City in Nature message across a wide banner and a nine-tile Instagram grid. Both use the same palette and nature imagery, but the composition changes to suit how each format is viewed."
+        },
+        {
+          "heading": "Banner composition",
+          "body": "The large headline anchors the left side, followed by a short supporting message and a Discover More call to action. On the right, a photographic cutout, torn-paper effect and illustrated greenery create a focal point that balances the text."
+        },
+        {
+          "heading": "Instagram rhythm",
+          "body": "The grid alternates photographic tiles with typographic messages such as Live Closer to Nature and Parks for Everyone. This creates variety while keeping the overall campaign recognisable through repeated colours, botanical shapes and related images."
+        },
+        {
+          "heading": "Tools and visual language",
+          "body": "Adobe Photoshop and Adobe Illustrator were both used. The finished work combines image compositing with graphic elements: deep green typography, cream backgrounds, soft organic shapes and yellow accents connect the environmental message across both outputs."
+        }
       ]
     },
     {
@@ -134,12 +166,12 @@ window.PORTFOLIO = {
       "category": "automation",
       "categoryLabel": "AI / automation",
       "title": "TelcoAssist AI",
-      "summary": "A hackathon team prototype for AI-assisted telco troubleshooting, roaming guidance and support escalation.",
+      "summary": "A two-hour team AI prototype exploring guided telco troubleshooting and roaming support.",
       "coverText": "TelcoAssist AI",
       "coverColor": "#d6dfdf",
       "image": "assets/images/projects/telcoassist-ai.png",
       "imageAlt": "TelcoAssist AI live demo homepage with guided diagnosis and simulated telco support scenarios.",
-      "details": "As part of a hackathon team, I worked on an AI customer support website for telco users. Our prototype brings troubleshooting and roaming guidance into one support experience across different providers.",
+      "details": "TelcoAssist AI was created as a team during a two-hour AI hackathon project. We used Base44 to rapidly explore how an AI-assisted website could bring telco troubleshooting, roaming guidance and support escalation into one experience.",
       "highlights": [
         "Created a team prototype with an AI support assistant and guided troubleshooting for common mobile and broadband issues.",
         "Included roaming and travel support alongside an agent console for reviewing escalated cases.",
@@ -160,6 +192,24 @@ window.PORTFOLIO = {
           "image": "assets/images/projects/live/telcoassist-ai-assistant.png",
           "alt": "TelcoAssist AI guided support assistant asking the user to select a telco",
           "caption": "Live website / guided AI assistant"
+        }
+      ],
+      "caseStudy": [
+        {
+          "heading": "The idea",
+          "body": "Telco support can involve diagnosing a connection issue, checking roaming options or explaining a problem to a support agent. Our concept brings these scenarios into a shared interface so users can start with the help they need."
+        },
+        {
+          "heading": "Working within two hours",
+          "body": "The short time frame made this an exercise in rapid AI prototyping. The focus was on communicating the main idea through a browsable interface and guided support scenarios, rather than developing a production service or integrating real telecommunications infrastructure."
+        },
+        {
+          "heading": "Interaction approach",
+          "body": "The assistant introduces choices step by step, beginning with the provider and the type of issue. Separate areas for roaming guidance and an agent console show how the proposed experience could serve both customers and support staff."
+        },
+        {
+          "heading": "Prototype boundaries",
+          "body": "The demonstration uses fictional customer information and simulated network data. Troubleshooting and escalation illustrate the proposed user journey; they do not diagnose a real network or send a case to a telecommunications provider."
         }
       ]
     },
@@ -200,6 +250,24 @@ window.PORTFOLIO = {
           "alt": "GameNight live Catan details with availability and expected return date",
           "caption": "Live website / individual game details"
         }
+      ],
+      "caseStudy": [
+        {
+          "heading": "The user need",
+          "body": "A board game borrowing platform needs to help visitors decide what to play before they borrow. The catalogue gives an overview of the library and availability, while the detail page provides information about one selected game."
+        },
+        {
+          "heading": "My contribution",
+          "body": "My main responsibility was the game catalogue and game detail experience within the team project. I connected the pages to game data using Express, MySQL and EJS, so the information is rendered from the database rather than maintained separately on static pages."
+        },
+        {
+          "heading": "Why two connected pages",
+          "body": "Separating browsing from detailed reading keeps the catalogue easy to scan. Visitors can compare the available games first, then open a focused page for the title they are interested in without crowding every catalogue item with the full description."
+        },
+        {
+          "heading": "How the detail page works",
+          "body": "Selecting a game opens GET /games/:id. The Express route uses req.params.id to identify the selected game, retrieves the corresponding information from MySQL and passes it to an EJS template. One reusable template can therefore display different games while keeping the page structure consistent."
+        }
       ]
     },
     {
@@ -222,7 +290,33 @@ window.PORTFOLIO = {
       "github": "https://github.com/xavlkh/ModuleGo",
       "live": "",
       "role": "Team Member",
-      "year": "2026"
+      "year": "2026",
+      "caseStudy": [
+        {
+          "heading": "Product context",
+          "body": "Module Go is a team project for exploring Republic Polytechnic modules through search, comparison, reviews and bookmarks. It brings module discovery and student feedback into one place."
+        },
+        {
+          "heading": "My contribution",
+          "body": "Alongside contributing to application features, I worked on the GitHub Actions CI workflow with pytest, Ruff and Trivy. My focus was on repeatable checks that support the team as changes are pushed to the repository."
+        },
+        {
+          "heading": "Why automate the checks",
+          "body": "Testing, linting and security scanning answer different questions. Pytest checks application behaviour, Ruff checks Python code quality, and Trivy provides security scanning. Running these checks through GitHub Actions makes them part of the shared development workflow."
+        },
+        {
+          "heading": "Reading the team pipeline",
+          "body": "The team’s CI diagram starts with a push to the remote repository, followed by a GitHub Actions build. It shows branches for pytest, Ruff, Trivy and SonarQube, with scan reports collected before the CI job completes. The diagram describes the overall team pipeline; my contribution above identifies the checks I worked on."
+        }
+      ],
+      "galleryTitle": "CI pipeline",
+      "gallery": [
+        {
+          "image": "assets/images/projects/process/module-go-ci.png",
+          "alt": "Team CI pipeline with GitHub Actions, pytest, Ruff, Trivy and SonarQube",
+          "caption": "Team presentation diagram — development workflow, rather than a live application screenshot."
+        }
+      ]
     },
     {
       "id": "sidehustle-launchpad",
@@ -240,21 +334,42 @@ window.PORTFOLIO = {
         "Tested navigation and key functions across team devices.",
         "Managed team roles and coordinated shared files and application testing."
       ],
-      "stack": "Botpress · AI tools · Multimedia integration · Application testing",
+      "stack": "Botpress · n8n · DeepSeek via OpenRouter · NotebookLM · Google Docs · Email automation · Website integration · Application testing",
       "github": "",
       "live": "https://1fannn.github.io/SideHustle-Launchpad/",
       "role": "Team Captain",
       "year": "2026",
       "gallery": [
         {
-          "image": "assets/images/projects/live/sidehustle-launchpad-home.png",
-          "alt": "SideHustle Launchpad live website introducing the student business mentor",
-          "caption": "Live website / landing page"
+          "image": "assets/images/projects/live/sidehustle-launchpad-complete-v4.png",
+          "alt": "Full-page screenshot of the SideHustle Launchpad website, including features, workflow, AI demo, video and FAQ",
+          "caption": "Live website / complete page — click to view the full-size screenshot."
+        }
+      ],
+      "caseStudy": [
+        {
+          "heading": "The problem",
+          "body": "Many tertiary students have useful skills and side hustle ideas, but limited time, capital and business knowledge make it difficult to get started. Our team designed Launchpad for polytechnic and university students aged 17–25 who need practical, beginner-friendly guidance."
         },
         {
-          "image": "assets/images/projects/live/sidehustle-launchpad-features.png",
-          "alt": "SideHustle Launchpad live features and workflow section",
-          "caption": "Live website / features and workflow"
+          "heading": "My contribution",
+          "body": "As Team Captain, I integrated the website and AI tools, coordinated tasks and supported testing. The project was a five-person collaboration: the complete Botpress and n8n workflow design was handled by a teammate, alongside separate contributions to research, the knowledge base, visual assets and promotional video."
+        },
+        {
+          "heading": "From conversation to a useful plan",
+          "body": "Rather than asking students to write a detailed business brief, the chatbot collects their skills, available time, budget and preferred platform through a conversation. These inputs shape a blueprint covering the business idea, target audience, pricing, marketing and a 30-day action plan."
+        },
+        {
+          "heading": "AI and automation decisions",
+          "body": "Botpress handles the conversation, with DeepSeek accessed through OpenRouter. Research organised in NotebookLM supports the knowledge base on job trends, pricing and freelance basics. The team’s n8n flow generates the blueprint, creates a Google Doc and emails it to the student, then returns a success or failure status to the chatbot."
+        },
+        {
+          "heading": "Designing for realistic advice",
+          "body": "The prompt constrains recommendations to be realistic, low-cost, ethical and beginner-friendly. This keeps the output focused on a student’s actual resources. A confirmation step before generation and a delivery retry loop address the hand-off between the chat and the emailed document."
+        },
+        {
+          "heading": "Interface approach",
+          "body": "The website introduces the idea before inviting visitors into the chatbot, with an explanation of the workflow and a demo for context. The aim is to make an unfamiliar AI service understandable before students share their details."
         }
       ]
     },
@@ -263,12 +378,12 @@ window.PORTFOLIO = {
       "category": "development",
       "categoryLabel": "Web apps",
       "title": "Meal Manager",
-      "summary": "A responsive food journal with personal meal records, ratings, favourites and location sharing.",
+      "summary": "A personal food-journal project I designed and built for fun, with meal records, ratings and favourites.",
       "coverText": "Meal Manager",
       "coverColor": "#dedacb",
       "image": "assets/images/projects/meal-manager.png",
       "imageAlt": "Meal Manager live website home screen.",
-      "details": "As the developer in 2026, I built and deployed a responsive food journal with account-specific data.",
+      "details": "Meal Manager is a personal project I designed and built for fun. I used the idea of a food journal to explore interface design and full-stack development, turning everyday meal records into a small, usable web application.",
       "highlights": [
         "Built meal records, ratings, favourites, address search and location sharing.",
         "Implemented user authentication and account-specific data storage with PostgreSQL.",
@@ -277,13 +392,27 @@ window.PORTFOLIO = {
       "stack": "Node.js · Express.js · EJS · PostgreSQL · Render",
       "github": "",
       "live": "https://meal-manager-k8a2.onrender.com/",
-      "role": "Developer",
+      "role": "Independent designer and developer",
       "year": "2026",
       "gallery": [
         {
           "image": "assets/images/projects/live/meal-manager-home.png",
           "alt": "Meal Manager live homepage with food illustrations",
           "caption": "Live website / homepage"
+        }
+      ],
+      "caseStudy": [
+        {
+          "heading": "A personal experiment",
+          "body": "This was a self-directed project rather than a client brief. A food journal gave me a familiar subject to experiment with while bringing together the visual side of a website and the logic behind storing and retrieving information."
+        },
+        {
+          "heading": "Designing around everyday use",
+          "body": "Meal records, ratings and favourites form the core of the experience: save a meal, record what you thought of it and return to the ones you enjoyed. Address search and location sharing add context to the food entries."
+        },
+        {
+          "heading": "From interface to application",
+          "body": "I designed and developed the project myself, using Node.js and Express for the server, EJS for page rendering and PostgreSQL for data storage. User authentication connects the journal to individual accounts, with Render hosting the deployed application."
         }
       ]
     }

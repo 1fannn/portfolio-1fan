@@ -10,3 +10,7 @@
 
 .screenshot-project-dialog:not(.design-project-dialog) .project-gallery { grid-template-columns:1fr; }
 .screenshot-project-dialog:not(.design-project-dialog) .project-gallery figure { width:100%; max-width:900px; justify-self:center; }
+
+.project-story-section { max-width:72ch; margin-block:30px; }
+.project-story-section p { line-height:1.8; margin-top:12px; }
+.project-story-section h3 { line-height:1.4; }

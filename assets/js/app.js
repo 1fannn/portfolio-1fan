@@ -86,7 +86,7 @@
         return url ? '<a href="' + escape(url) + '" target="_blank" rel="noopener noreferrer">' + label + '</a>' : '';
       }).join('');
       const gallery = item.gallery?.length
-        ? (item.category === 'design' ? '' : '<h3>Website screenshots</h3>')
+        ? (item.category === 'design' ? '' : '<h3>' + escape(item.galleryTitle || 'Website screenshots') + '</h3>')
           + '<div class="project-gallery">'
           + item.gallery.map(picture => '<figure><a href="' + escape(imagePath(picture.image))
             + '" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: ' + escape(picture.alt)
@@ -95,12 +95,14 @@
             + (picture.caption ? '<figcaption>' + escape(picture.caption) + '</figcaption>' : '') + '</figure>').join('')
           + '</div>'
         : '';
+      const caseStudy = (item.caseStudy || []).map(section => '<section class="project-story-section"><h3>' + escape(section.heading) + '</h3><p>' + escape(section.body) + '</p></section>').join('');
       document.querySelector('#project-dialog-body').innerHTML =
         '<p class="dialog-category">' + escape(item.categoryLabel || item.category).replace(" / ", ' <strong class="text-slash">/</strong> ')
         + '</p><h2 id="project-dialog-title">' + escape(item.title) + '</h2><p>' + escape(item.details) + '</p>'
         + (item.highlights?.length ? '<ul class="project-highlights">' + item.highlights.map(point => '<li>' + escape(point) + '</li>').join('') + '</ul>' : '')
         + (item.designApproach ? '<h3>Design approach</h3><p>' + escape(item.designApproach) + '</p>' : '')
         + (item.visualStyle ? '<h3>Visual style</h3><p>' + escape(item.visualStyle) + '</p>' : '')
+        + caseStudy
         + (links ? '<div class="dialog-links">' + links + '</div>' : '')
         + '<h3>Tools <strong class="text-slash">/</strong> methods</h3><p>' + escape(item.stack) + '</p>'
         + gallery;
